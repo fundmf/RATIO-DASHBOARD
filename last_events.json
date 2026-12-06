@@ -122,7 +122,8 @@
     "fartcoin:2026-11-16",
     "fartcoin:2026-11-24",
     "fartcoin:2026-12-01",
-    "fartcoin:2026-12-03"
+    "fartcoin:2026-12-03",
+    "fartcoin:2026-12-06"
   ],
   "inverse_fartcoin": [
     "inverse_fartcoin:2025-09-12",
@@ -323,6 +324,7 @@
     "bfspx:2026-11-14",
     "bfspx:2026-11-24",
     "bfspx:2026-12-01",
-    "bfspx:2026-12-03"
+    "bfspx:2026-12-03",
+    "bfspx:2026-12-06"
   ]
 }
