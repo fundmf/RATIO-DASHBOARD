@@ -1,9 +1,9 @@
 {
- "last_updated": "2026-12-04T14:59:35Z",
- "data_updated": "2026-12-04T14:59:35Z",
+ "last_updated": "2026-12-08T18:50:51Z",
+ "data_updated": "2026-12-08T18:50:51Z",
  "drop_alert": {
-  "last_checked_week": "2026-11-30",
-  "last_alert": "2026-12-02T03:09:51Z"
+  "last_checked_week": "2026-12-07",
+  "last_alert": "2026-12-08T18:50:51Z"
  },
  "unit": "USD per GPU-hour, on-demand cloud rental",
  "primary_source": {
@@ -211,13 +211,20 @@
   },
   {
    "week": "2026-11-30",
-   "H100": 3.83,
-   "H100_providers": 50,
-   "H200": 4.705,
+   "H100": 3.77,
+   "H100_providers": 51,
+   "H200": 4.6738,
+   "H200_providers": 41
+  },
+  {
+   "week": "2026-12-07",
+   "H100": 3.725,
+   "H100_providers": 52,
+   "H200": 4.5912,
    "H200_providers": 42
   }
  ],
- "latest_week": "2026-11-30",
+ "latest_week": "2026-12-07",
  "crosscheck": {
   "H100": [
    {
@@ -543,6 +550,22 @@
    {
     "date": "2026-12-03",
     "price": 3.21
+   },
+   {
+    "date": "2026-12-04",
+    "price": 3.19
+   },
+   {
+    "date": "2026-12-05",
+    "price": 3.18
+   },
+   {
+    "date": "2026-12-06",
+    "price": 3.19
+   },
+   {
+    "date": "2026-12-07",
+    "price": 3.18
    }
   ],
   "H200": [
@@ -873,16 +896,32 @@
    {
     "date": "2026-12-03",
     "price": 3.71
+   },
+   {
+    "date": "2026-12-04",
+    "price": 3.76
+   },
+   {
+    "date": "2026-12-05",
+    "price": 3.77
+   },
+   {
+    "date": "2026-12-06",
+    "price": 3.75
+   },
+   {
+    "date": "2026-12-07",
+    "price": 3.66
    }
   ]
  },
  "health": {
-  "last_run": "2026-12-04T14:59:35Z",
+  "last_run": "2026-12-08T18:50:51Z",
   "primary": "getdeploying weekly.json",
   "crosscheck": "ok",
   "problems": [],
   "warnings": [
-   "H100 2026-11-30: source revised $3.95 -> $3.83"
+   "H100 2026-11-30: source revised $3.83 -> $3.77"
   ],
   "last_alert_date": "2026-10-21"
  }
