@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-09T21:24:16Z",
+ "last_updated": "2026-12-11T23:42:08Z",
  "data_updated": "2026-12-09T21:24:16Z",
  "drop_alert": {
   "last_checked_week": "2026-12-07",
@@ -574,6 +574,14 @@
    {
     "date": "2026-12-09",
     "price": 3.19
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.19
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.18
    }
   ],
   "H200": [
@@ -928,11 +936,19 @@
    {
     "date": "2026-12-09",
     "price": 3.66
+   },
+   {
+    "date": "2026-12-10",
+    "price": 3.69
+   },
+   {
+    "date": "2026-12-11",
+    "price": 3.72
    }
   ]
  },
  "health": {
-  "last_run": "2026-12-09T21:24:16Z",
+  "last_run": "2026-12-11T23:42:08Z",
   "primary": "getdeploying weekly.json",
   "crosscheck": "ok",
   "problems": [],
