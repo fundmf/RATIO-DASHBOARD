@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-16T02:29:13Z",
- "data_updated": "2026-12-16T02:29:13Z",
+ "last_updated": "2026-12-16T17:25:13Z",
+ "data_updated": "2026-12-16T17:25:13Z",
  "drop_alert": {
   "last_checked_week": "2026-12-14",
   "last_alert": "2026-12-16T02:29:13Z"
@@ -225,8 +225,8 @@
   },
   {
    "week": "2026-12-14",
-   "H100": 3.6906,
-   "H100_providers": 52,
+   "H100": 3.67,
+   "H100_providers": 51,
    "H200": 4.5913,
    "H200_providers": 42
   }
@@ -987,7 +987,7 @@
   ]
  },
  "health": {
-  "last_run": "2026-12-16T02:29:13Z",
+  "last_run": "2026-12-16T17:25:13Z",
   "primary": "getdeploying weekly.json",
   "crosscheck": "ok",
   "problems": [],
