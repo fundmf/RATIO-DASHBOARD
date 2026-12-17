@@ -1,6 +1,4 @@
 {
-  "alerted": {
-    "^NDX:2026-12-15": 2.03
-  },
-  "last_scan_ts": 1797458185
+  "alerted": {},
+  "last_scan_ts": 1797465675
 }
