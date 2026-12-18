@@ -1,6 +1,6 @@
 {
- "last_updated": "2026-12-16T17:25:13Z",
- "data_updated": "2026-12-16T17:25:13Z",
+ "last_updated": "2026-12-18T12:57:57Z",
+ "data_updated": "2026-12-18T12:57:57Z",
  "drop_alert": {
   "last_checked_week": "2026-12-14",
   "last_alert": "2026-12-16T02:29:13Z"
@@ -226,8 +226,8 @@
   {
    "week": "2026-12-14",
    "H100": 3.67,
-   "H100_providers": 51,
-   "H200": 4.5913,
+   "H100_providers": 53,
+   "H200": 4.84,
    "H200_providers": 42
   }
  ],
@@ -605,6 +605,14 @@
    {
     "date": "2026-12-15",
     "price": 3.2
+   },
+   {
+    "date": "2026-12-16",
+    "price": 3.19
+   },
+   {
+    "date": "2026-12-17",
+    "price": 3.19
    }
   ],
   "H200": [
@@ -983,15 +991,25 @@
    {
     "date": "2026-12-15",
     "price": 3.75
+   },
+   {
+    "date": "2026-12-16",
+    "price": 3.7
+   },
+   {
+    "date": "2026-12-17",
+    "price": 3.7
    }
   ]
  },
  "health": {
-  "last_run": "2026-12-16T17:25:13Z",
+  "last_run": "2026-12-18T12:57:57Z",
   "primary": "getdeploying weekly.json",
   "crosscheck": "ok",
   "problems": [],
-  "warnings": [],
+  "warnings": [
+   "H200 2026-12-14: source revised $4.5913 -> $4.84"
+  ],
   "last_alert_date": "2026-10-21"
  }
 }
