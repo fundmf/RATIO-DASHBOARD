@@ -1,4 +1,6 @@
 {
-  "alerted": {},
-  "last_scan_ts": 1798836761
+  "alerted": {
+    "xyz:BRENTOIL:2027-01-02": 4.06
+  },
+  "last_scan_ts": 1798848711
 }
